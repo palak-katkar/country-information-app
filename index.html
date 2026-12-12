@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Country Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">Country<span>Explorer.</span></div>
+        <div class="nav-text">EXPLORE THE WORLD</div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <p class="eyebrow">A WORLD OF DISCOVERY</p>
+
+            <h1>Every country has<br>a story to tell.</h1>
+
+            <p class="description">
+                Discover the places, people and details that make
+                every corner of our world unique.
+            </p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="countryInput"
+                    placeholder="Search for a country..."
+                >
+
+                <button id="searchBtn">Explore →</button>
+            </div>
+
+        </section>
+
+        <section class="result-section">
+
+            <div class="section-heading">
+                <h2>Country Information</h2>
+                <span>YOUR DISCOVERY STARTS HERE</span>
+            </div>
+
+            <div id="countryInfo">
+
+                <div class="empty-state">
+                    <div class="globe">◎</div>
+                    <h3>Ready to explore?</h3>
+                    <p>Search for a country to discover its information.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Country Explorer &nbsp;·&nbsp; Discover the world, one country at a time.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
